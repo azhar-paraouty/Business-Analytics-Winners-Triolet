@@ -1,58 +1,148 @@
 # 📊 BI & Business Analytics Project – Winner’s Triolet
 
-## 📌 Overview
-This project demonstrates the application of Business Intelligence (BI) and Business Analytics (BA) techniques to transform raw data into actionable business insights.  
+---
 
-The analysis supports decision-making across sales, customers, inventory, and human resources, aligned with an ERP-based business environment (**Odoo**).
+## 📌 Overview
+This project demonstrates how Business Intelligence (BI) and Business Analytics (BA) can be used to transform raw operational data into actionable insights for decision-making.
+
+The analysis simulates a real-world retail environment (**Winner’s Triolet**) and supports key business functions including:
+- Sales performance monitoring  
+- Customer segmentation and retention  
+- Inventory and supply chain optimization  
+- Workforce performance management  
+
+The project aligns with an integrated ERP environment using **Odoo**, ensuring that insights reflect realistic business processes.
+
+---
+
+## 🎯 Project Objectives
+The main goal of this project is to:
+
+- Convert raw datasets into structured, analysis-ready data  
+- Develop interactive dashboards to monitor KPIs  
+- Identify patterns and inefficiencies across business operations  
+- Support **data-driven decision-making** at both operational and strategic levels  
 
 ---
 
 ## 🛠️ Tools & Technologies
-- **Microsoft Excel** (Data Cleaning & Preparation)  
-- **Tableau** (Data Visualization & Dashboards)  
-- **Odoo ERP** (Business Process Simulation)  
+- **Microsoft Excel** → Data cleaning, transformation, preprocessing  
+- **Tableau** → Dashboard design, visualization, and storytelling  
+- **Odoo ERP** → Business process simulation (O2C, P2P, HR integration)  
 
 ---
 
 ## 📂 Datasets Used
-Data was sourced from Kaggle:
+Data was sourced from Kaggle and adapted to fit the business context:
 
-- [Supermarket Sales Dataset](https://www.kaggle.com/datasets/muhdaniyal/supermarket-sales-cleaned-dataset) (Modified)
-  
-- [Supply Chain Dataset](https://www.kaggle.com/code/amirmotefaker/supply-chain-analysis/) (Used as-is) 
+- **Supermarket Sales Dataset (Modified)**  
+  https://www.kaggle.com/datasets/muhdaniyal/supermarket-sales-cleaned-dataset  
 
-- [Employee Dataset](https://www.kaggle.com/datasets/thedevastator/employee-attrition-and-factors) (Used as-is)
+- **Supply Chain Dataset (Used as-is)**  
+  https://www.kaggle.com/code/amirmotefaker/supply-chain-analysis/  
 
-> *Some datasets were converted from CSV to Excel (.xlsx) for preprocessing and Tableau compatibility.*
+- **Employee Dataset (Used as-is)**  
+  https://www.kaggle.com/datasets/thedevastator/employee-attrition-and-factors  
+
+> ⚠️ Note: Some datasets were converted from CSV to Excel (.xlsx) for preprocessing and Tableau compatibility.
 
 ---
 
 ## ⚙️ Data Preparation
-Data transformation included:
-- Filtering to a single business branch (**Winner’s Triolet**)  
-- Creating customer segmentation (**Wiiv Loyalty vs Walk-In**)  
+Data preparation was a critical step to ensure meaningful analysis.
+
+Key transformations included:
+- Filtering data to a single branch, 'Branch A' (**representing Winner’s Triolet**)  
+- Creating customer segments (**Wiiv Loyalty vs Walk-In Customers depiction**)  
 - Mapping product categories to business-defined structure  
-- Removing irrelevant attributes  
-- Standardizing profit using gross income  
+- Removing irrelevant or redundant attributes  
+- Defining **profit using gross income** for consistency  
 
 ---
 
 ## 📊 Dashboards (Tableau)
-The following dashboards were developed:
-- **Sales & Profit Dashboard**  
-- **Customer Analytics Dashboard**  
-- **Inventory & Supply Chain Dashboard**  
-- **Employee Performance Dashboard**  
 
-Each dashboard addresses specific BI/BA questions and supports operational and strategic decisions.
+### 1. Sales & Profit Dashboard
+**Purpose:** Monitor revenue trends, product demand, and profitability  
+
+**Key Insights:**
+- Bakery & Staples generates the highest profit  
+- Beverages has the highest sales volume  
+- Some high-volume categories yield lower profit (margin issues)  
+- Monthly sales show fluctuations (January peak, February decline)  
+
+**Business Impact:**
+- Supports inventory prioritization  
+- Identifies pricing and cost optimization opportunities  
+- Enables seasonal sales strategy adjustments  
 
 ---
 
-## 📈 Key Insights
-- High-demand product categories identified for inventory prioritization  
-- Customer segments analyzed for revenue contribution and loyalty  
-- Stock risks and supply chain inefficiencies detected  
-- Workforce performance and workload imbalances identified  
+### 2. Customer Analytics Dashboard
+**Purpose:** Analyze customer segments, revenue contribution, and satisfaction  
+
+**Key Insights:**
+- Loyalty customers generate slightly higher revenue and profit  
+- Walk-In customers contribute nearly equal revenue (high conversion potential)  
+- Female customers dominate loyalty engagement  
+- Satisfaction is high, but expectations differ between segments  
+
+**Business Impact:**
+- Supports loyalty program expansion  
+- Enables targeted marketing strategies  
+- Improves customer retention and engagement  
+
+---
+
+### 3. Inventory & Supply Chain Dashboard
+**Purpose:** Monitor stock levels, supplier performance, and production efficiency  
+
+**Key Insights:**
+- Skincare products face high stockout risk  
+- Supplier delays and defect rates impact availability  
+- Production inefficiencies increase costs in certain categories  
+- Inventory allocation is inconsistent across product types  
+
+**Business Impact:**
+- Improves reorder planning and stock management  
+- Supports supplier evaluation and diversification  
+- Reduces operational costs through efficiency improvements  
+
+---
+
+### 4. Employee Performance Dashboard
+**Purpose:** Evaluate workforce productivity, workload, and compensation  
+
+**Key Insights:**
+- Salary does not always align with performance  
+- High overtime correlates with lower performance (fatigue effect)  
+- Workforce is gender-imbalanced  
+- Some employees outperform despite average compensation  
+
+**Business Impact:**
+- Enables performance-based compensation strategies  
+- Improves workload distribution  
+- Supports HR planning and diversity initiatives  
+
+---
+
+## 🔄 End-to-End Workflow
+This project follows a typical BI pipeline:
+
+1. **Data Collection** → Gather raw datasets  
+2. **Data Cleaning (Excel)** → Prepare structured data  
+3. **Data Modeling** → Define metrics (sales, profit, KPIs)  
+4. **Visualization (Tableau)** → Build interactive dashboards  
+5. **Insight Generation** → Identify trends and issues  
+6. **Business Decisions** → Translate insights into actions  
+
+---
+
+## 📈 Key Outcomes
+- Identified high-performing product categories and revenue drivers  
+- Detected inefficiencies in supply chain and production  
+- Highlighted customer segmentation opportunities  
+- Revealed workforce performance and workload issues  
 
 ---
 
@@ -70,16 +160,25 @@ Each dashboard addresses specific BI/BA questions and supports operational and s
    ├── inventory_dashboard.png
    ├── employee_dashboard.png
 ```
+---
+
+## 🚀 How to Use This Project
+1. Open datasets in Excel to review data preparation steps  
+2. View dashboard images in `/dashboards`  
+3. (Optional) Recreate dashboards in Tableau using provided datasets  
+4. Use insights as a reference for BI reporting and decision-making  
 
 ---
 
 ## ⚠️ Disclaimer
-This project was developed for academic purposes.  
-Datasets are publicly available and may not fully represent real-world business operations.
+This project was developed for academic purposes ONLY.  
+Datasets are publicly available and may not fully reflect real-world business complexity.
 
 ---
 
 ## 👤 Author
 **Azhar**  
 Year 2 Information Systems Student  
-Mauritius
+Mauritius  
+
+---
