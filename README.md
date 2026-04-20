@@ -35,7 +35,7 @@ The main goal of this project is to:
 ## 📂 Datasets Used
 Data was sourced from Kaggle and adapted to fit the business context:
 
-- **Supermarket Sales Dataset (Modified)**  
+- **Supermarket Sales Dataset (Modified twice)**  
   https://www.kaggle.com/datasets/muhdaniyal/supermarket-sales-cleaned-dataset  
 
 - **Supply Chain Dataset (Used as-is)**  
@@ -148,11 +148,15 @@ This project follows a typical BI pipeline:
 
 ## 📁 Repository Structure
 ```
-/datasets
-   ├── supermarket_original.xlsx
-   ├── supermarket_modified.xlsx
-   ├── supply_chain.xlsx
-   ├── employees.xlsx
+/data
+   /raw
+      ├── dataset1_supermarket_original.csv
+      ├── dataset2_supply_chain.xlsx
+      ├── dataset3_employees.xlsx
+
+   /processed
+      ├── dataset1_supermarket_modified.xlsx
+      ├── dataset1_supermarket_modified_final.xlsx
 
 /dashboards
    ├── sales_dashboard.png
